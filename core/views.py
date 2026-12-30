@@ -17,6 +17,7 @@ except ImportError:
 
 from .models import Project
 from .forms import ContactForm
+from .data.projects import DEFAULT_PROJECTS
 
 load_dotenv()
 
@@ -32,7 +33,12 @@ if GENAI_AVAILABLE and GEMINI_API_KEY:
 
 
 def home(request):
-    projects = Project.objects.all()
+    try:
+        db_projects = list(Project.objects.all())
+    except Exception:
+        db_projects = []
+
+    projects = db_projects if db_projects else DEFAULT_PROJECTS
     return render(request, 'home.html', {'projects': projects})
 
 
@@ -112,11 +118,11 @@ def gemini_chatbot_api(request):
             You are a smart, professional, witty, and friendly AI assistant for Abhishek Sharma's portfolio website. 
             Answer naturally and concisely in 2-3 sentences. Never output markdown asterisks or code formatting.
             Abhishek's Details:
-            - Role: Python / Django Full-Stack Developer
-            - Education: B.Sc IT from Lovely Professional University (2023-2026)
-            - Core Skills: Python, Django, REST APIs, SQL, Tailwind CSS, JavaScript
-            - Projects: Django E-Commerce, Multi-Author CMS, REST API Task Tracker, Security Incident Portal
-            - Contact: Mex3yoursis@gmail.com | +91 7018874881
+- Role: Python / Django Full-Stack Developer
+- Education: B.Sc IT from Lovely Professional University (2023-2026)
+- Core Skills: Python, Django, REST APIs, SQL, Tailwind CSS, JavaScript
+- Projects: Django E-Commerce, Multi-Author CMS, REST API Task Tracker, Security Incident Portal
+- Contact: Mex3yoursis@gmail.com | +91 7018874881
             """
 
             try:
