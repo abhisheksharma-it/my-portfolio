@@ -9,11 +9,11 @@ DEFAULT_PROJECTS = [
         "link": "https://as-store-frontend.onrender.com",
     },
     {
-        "title": "Developer Portfolio & Fail-Safe AI Assistant",
+        "title": "Role-Based Multi-Author CMS & Blog",
         "description": (
-            "Personal Django web portfolio deployed with custom domain routing, dynamic contact "
-            "workflow, and an integrated Google GenAI chatbot backed by a zero-downtime rule-based fallback engine."
+            "Modular Django CMS engineered with custom RBAC (Admin, Editor, Reader), object-level "
+            "ownership, N+1-optimized relational schemas, Bleach-sanitized Markdown rendering, and a moderated comment pipeline."
         ),
-        "link": "https://github.com/abhisheksharma-it",
+        "link": "https://github.com/abhisheksharma-it/multi-author-cms",
     },
 ]
