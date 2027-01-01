@@ -16,4 +16,12 @@ DEFAULT_PROJECTS = [
         ),
         "link": "https://github.com/abhisheksharma-it/multi-author-cms",
     },
+    {
+        "title": "RESTful API Automation & Task Tracker",
+        "description": (
+            "JWT-secured Django REST Framework API featuring strict async payload validation "
+            "(webhooks, email reports, data sync), custom pagination/filtering, atomic retry budgets, and OpenAPI Swagger docs."
+        ),
+        "link": "https://github.com/abhisheksharma-it/task-tracker-api",
+    },
 ]
