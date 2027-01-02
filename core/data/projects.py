@@ -33,4 +33,3 @@ DEFAULT_PROJECTS = [
         "link": "https://github.com/abhisheksharma-it/security-incident-portal",
     },
 ]
-]
