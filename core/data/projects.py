@@ -24,4 +24,13 @@ DEFAULT_PROJECTS = [
         ),
         "link": "https://github.com/abhisheksharma-it/task-tracker-api",
     },
+    {
+        "title": "Security Risk & Breach Incident Portal",
+        "description": (
+            "Django SecOps backend that parses and categorizes CSV/syslog alerts with SHA-256 deduplication, "
+            "automated risk scoring, signal-driven immutable audit trails, and a custom Django Admin analytics dashboard."
+        ),
+        "link": "https://github.com/abhisheksharma-it/security-incident-portal",
+    },
+]
 ]
